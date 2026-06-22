@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Abhinav Kumar — AI Prompt Engineer, Social Media Marketer, Graphic Designer & Web Developer. Based in Gonda, UP, India." />
+    <meta name="keywords"
+        content="Abhinav Kumar, AI Prompt Engineering, Social Media Marketing, Graphic Design, Web Development, Portfolio" />
+    <meta name="author" content="Abhinav Kumar" />
+    <meta property="og:title" content="Abhinav Kumar | Portfolio" />
+    <meta property="og:description"
+        content="Multi-disciplinary professional — AI, Marketing, Design & Web Development." />
+    <meta property="og:type" content="website" />
+    <title>Abhinav Kumar | Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&family=Dancing+Script:wght@400;500;600;700&family=Great+Vibes&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <!-- ===== CANVAS PARTICLE BG ===== -->
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <!-- ===== NAVBAR ===== -->
+    <header id="navbar" role="banner">
+        <nav class="nav-container" aria-label="Primary Navigation">
+            <div class="nav-logo">
+                <span class="logo-text">AK<span class="logo-accent">.</span></span>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false"
+                aria-controls="nav-menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="nav-menu" role="list">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- ===== HERO SECTION ===== -->
+        <section id="hero" class="section-hero" aria-label="Hero Introduction">
+            <div class="hero-content">
+                <div class="hero-image-wrapper reveal">
+                    <div class="image-frame" role="img" aria-label="Abhinav Kumar profile avatar">
+                        <div class="avatar-placeholder">
+                            <img src="assets/Gemini_Generated_Image_sc2c3xsc2c3xsc2c.png"
+                                alt="Abhinav Kumar profile photo" class="profile-img" />
+                            <div class="avatar-ring ring-1" aria-hidden="true"></div>
+                            <div class="avatar-ring ring-2" aria-hidden="true"></div>
+                            <div class="avatar-ring ring-3" aria-hidden="true"></div>
+                        </div>
+                        <div class="image-corner tl" aria-hidden="true"></div>
+                        <div class="image-corner tr" aria-hidden="true"></div>
+                        <div class="image-corner bl" aria-hidden="true"></div>
+                        <div class="image-corner br" aria-hidden="true"></div>
+                    </div>
+                </div>
+                <div class="hero-tag">
+                    <span class="tag-code">&lt;</span>
+                    <span class="tag-text">Hello, World!</span>
+                    <span class="tag-code">/&gt;</span>
+                </div>
+                <h1 class="hero-name">
+                    <span class="name-line">
+                        <span class="letter" style="--i:0">A</span><span class="letter" style="--i:1">b</span><span
+                            class="letter" style="--i:2">h</span><span class="letter" style="--i:3">i</span><span
+                            class="letter" style="--i:4">n</span><span class="letter" style="--i:5">a</span><span
+                            class="letter" style="--i:6">v</span>
+                    </span>
+                    <span class="name-line accent">
+                        <span class="shimmer-text">Kumar</span>
+                    </span>
+                </h1>
+                <div class="hero-role-wrapper" aria-live="polite" aria-atomic="true">
+                    <span class="role-bracket">&lt;</span>
+                    <span class="role-prefix">I am a </span>
+                    <span class="role-text" id="role-text"></span>
+                    <span class="cursor-blink">|</span>
+                    <span class="role-bracket">/&gt;</span>
+                </div>
+                <div class="hero-bio-container reveal">
+                    <p class="hero-bio">
+                        I'm a <strong>multi-disciplinary digital professional</strong> from Gonda, UP — passionate
+                        about technology and creative problem-solving. I've built expertise in AI, marketing, design,
+                        and web
+                        development to become a complete digital ecosystem.
+                    </p>
+                    <p class="hero-bio">
+                        Whether it's uncovering digital footprints, engineering precise AI prompts, crafting visual
+                        identities, or building web experiences — I bring <strong>technical depth + creative
+                            instinct</strong> to every project.
+                    </p>
+                </div>
+
+                <div class="hero-stats reveal" aria-label="Quick statistics">
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="5">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-label">Domains</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="5">0</span>
+                        <span class="stat-plus"></span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="2">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-label">Years Learning</span>
+                    </div>
+                </div>
+
+                <div class="hero-meta">
+                    <span class="meta-item">
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                        Gonda, Uttar Pradesh, India
+                    </span>
+                    <span class="meta-divider" aria-hidden="true">•</span>
+                    <span class="meta-item">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <a href="mailto:businessabhinav66@gmail.com">businessabhinav66@gmail.com</a>
+                    </span>
+                </div>
+                <div class="hero-cta">
+                    <a href="https://wa.me/919305298053?text=Hi%20Abhinav!%20I%20found%20your%20portfolio%20and%20I'd%20like%20to%20hire%20you."
+                        target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="hire-btn">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        Hire Me
+                    </a>
+                    <a href="#services" class="btn btn-outline" id="work-btn">
+                        <i class="fas fa-eye" aria-hidden="true"></i>
+                        View Work
+                    </a>
+                </div>
+                <div class="hero-social" aria-label="Social Media Links">
+                    <a href="https://www.linkedin.com/in/abhinav-kumar-xa" target="_blank" rel="noopener noreferrer"
+                        class="social-icon" aria-label="LinkedIn Profile">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/kumarabhinav-bit/" target="_blank" rel="noopener noreferrer"
+                        class="social-icon" aria-label="GitHub Profile">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.instagram.com/abhinav.xa" target="_blank" rel="noopener noreferrer"
+                        class="social-icon" aria-label="Instagram Profile">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator" aria-hidden="true">
+                <div class="scroll-line"></div>
+                <span>Scroll</span>
+            </div>
+        </section>
+
+        <!-- ===== SERVICES SECTION ===== -->
+        <section id="services" class="section section-alt reveal" aria-labelledby="services-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// what_i_do</span>
+                    <h2 id="services-heading" class="section-title">My Services</h2>
+                    <div class="section-line" aria-hidden="true"></div>
+                </div>
+                <div class="services-grid">
+
+                    <article class="service-card reveal" aria-labelledby="service-smm">
+                        <div class="service-icon-wrap">
+                            <i class="fas fa-chart-line service-icon" aria-hidden="true"></i>
+                        </div>
+                        <h3 id="service-smm" class="service-title">Social Media Marketing</h3>
+                        <ul class="service-list" role="list">
+                            <li>Brand strategy &amp; content planning</li>
+                            <li>Instagram, LinkedIn growth hacking</li>
+                            <li>Affiliate &amp; influencer marketing</li>
+                            <li>Analytics &amp; campaign reporting</li>
+                            <li>Shopify store optimization</li>
+                        </ul>
+                        <div class="card-glow" aria-hidden="true"></div>
+                    </article>
+
+                    <article class="service-card reveal" aria-labelledby="service-ai">
+                        <div class="service-icon-wrap">
+                            <i class="fas fa-robot service-icon" aria-hidden="true"></i>
+                        </div>
+                        <h3 id="service-ai" class="service-title">AI Prompt Engineering</h3>
+                        <ul class="service-list" role="list">
+                            <li>Custom GPT system prompt design</li>
+                            <li>AI workflow automation</li>
+                            <li>Prompt optimization for accuracy</li>
+                            <li>AI tool integration &amp; consulting</li>
+                            <li>Content generation strategies</li>
+                        </ul>
+                        <div class="card-glow" aria-hidden="true"></div>
+                    </article>
+
+                    <article class="service-card reveal" aria-labelledby="service-design">
+                        <div class="service-icon-wrap">
+                            <i class="fas fa-palette service-icon" aria-hidden="true"></i>
+                        </div>
+                        <h3 id="service-design" class="service-title">Graphic Designing</h3>
+                        <ul class="service-list" role="list">
+                            <li>Brand identity &amp; logo design</li>
+                            <li>Social media post templates</li>
+                            <li>UI/UX wireframes &amp; prototypes</li>
+                            <li>Print &amp; digital marketing assets</li>
+                            <li>Thumbnail &amp; banner design</li>
+                        </ul>
+                        <div class="card-glow" aria-hidden="true"></div>
+                    </article>
+
+                    <article class="service-card reveal" aria-labelledby="service-web">
+                        <div class="service-icon-wrap">
+                            <i class="fas fa-code service-icon" aria-hidden="true"></i>
+                        </div>
+                        <h3 id="service-web" class="service-title">Web Development</h3>
+                        <ul class="service-list" role="list">
+                            <li>Responsive HTML/CSS/JS websites</li>
+                            <li>Landing pages &amp; portfolios</li>
+                            <li>E-commerce with Shopify</li>
+                            <li>GitHub Pages deployment</li>
+                            <li>Performance &amp; SEO optimization</li>
+                        </ul>
+                        <div class="card-glow" aria-hidden="true"></div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PROJECTS SECTION ===== -->
+        <section id="projects" class="section reveal" aria-labelledby="projects-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// web_dev_projects</span>
+                    <h2 id="projects-heading" class="section-title">Latest Works</h2>
+                    <div class="section-line" aria-hidden="true"></div>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project Card 1 -->
+                    <article class="project-card reveal" aria-labelledby="project-1">
+                        <div class="project-img-wrap">
+                            <img src="assets/Webdevelopment%20project/Screenshot%202026-03-06%20132910.png"
+                                alt="Web Development Project Screenshot 1" class="project-img" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3 id="project-1" class="project-title">Project Delta</h3>
+                            <p class="project-desc">A modern, responsive web application focusing on user experience and
+                                clean interfaces.</p>
+                            <div class="project-tags">
+                                <span class="p-tag">HTML</span>
+                                <span class="p-tag">CSS</span>
+                                <span class="p-tag">JS</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 2 -->
+                    <article class="project-card reveal" aria-labelledby="project-2">
+                        <div class="project-img-wrap">
+                            <img src="assets/Webdevelopment%20project/Screenshot%202026-03-06%20133243.png"
+                                alt="Web Development Project Screenshot 2" class="project-img" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3 id="project-2" class="project-title">Project Nexus</h3>
+                            <p class="project-desc">A comprehensive dashboard design built for high-performance and data
+                                visualization.</p>
+                            <div class="project-tags">
+                                <span class="p-tag">React</span>
+                                <span class="p-tag">Tailwind</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 3 -->
+                    <article class="project-card reveal" aria-labelledby="project-3">
+                        <div class="project-img-wrap">
+                            <img src="assets/Webdevelopment%20project/Screenshot%202026-03-06%20133452.png"
+                                alt="Web Development Project Screenshot 3" class="project-img" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3 id="project-3" class="project-title">Project Apex</h3>
+                            <p class="project-desc">An interactive landing page with tailored user flows and optimized
+                                conversion rates.</p>
+                            <div class="project-tags">
+                                <span class="p-tag">Next.js</span>
+                                <span class="p-tag">Framer Motion</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SKILLS SECTION ===== -->
+        <section id="skills" class="section reveal" aria-labelledby="skills-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// core_skills</span>
+                    <h2 id="skills-heading" class="section-title">Technical Arsenal</h2>
+                    <div class="section-line" aria-hidden="true"></div>
+                </div>
+                <div class="skills-categories">
+
+                    <div class="skill-group reveal">
+                        <h3 class="skill-group-title"><i class="fas fa-terminal" aria-hidden="true"></i> Technical</h3>
+                        <div class="skill-bars">
+                            <div class="skill-bar-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML / CSS / JS</span>
+                                    <span class="skill-pct">80%</span>
+                                </div>
+                                <div class="skill-track" role="progressbar" aria-valuenow="80" aria-valuemin="0"
+                                    aria-valuemax="100" aria-label="HTML CSS JS skill level 80%">
+                                    <div class="skill-fill" data-width="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">GitHub / Version Control</span>
+                                    <span class="skill-pct">75%</span>
+                                </div>
+                                <div class="skill-track" role="progressbar" aria-valuenow="75" aria-valuemin="0"
+                                    aria-valuemax="100" aria-label="GitHub skill level 75%">
+                                    <div class="skill-fill" data-width="75"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-group reveal">
+                        <h3 class="skill-group-title"><i class="fas fa-paintbrush" aria-hidden="true"></i> Design</h3>
+                        <div class="skill-bars">
+                            <div class="skill-bar-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Graphic Design</span>
+                                    <span class="skill-pct">80%</span>
+                                </div>
+                                <div class="skill-track" role="progressbar" aria-valuenow="80" aria-valuemin="0"
+                                    aria-valuemax="100" aria-label="Graphic Design skill level 80%">
+                                    <div class="skill-fill" data-width="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">UI / UX Design</span>
+                                    <span class="skill-pct">70%</span>
+                                </div>
+                                <div class="skill-track" role="progressbar" aria-valuenow="70" aria-valuemin="0"
+                                    aria-valuemax="100" aria-label="UI UX Design skill level 70%">
+                                    <div class="skill-fill" data-width="70"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Brand Identity</span>
+                                    <span class="skill-pct">75%</span>
+                                </div>
+                                <div class="skill-track" role="progressbar" aria-valuenow="75" aria-valuemin="0"
+                                    aria-valuemax="100" aria-label="Brand Identity skill level 75%">
+                                    <div class="skill-fill" data-width="75"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-group reveal">
+                        <h3 class="skill-group-title"><i class="fas fa-bullhorn" aria-hidden="true"></i> Marketing</h3>
+                        <div class="skill-bars">
+                            <div class="skill-bar-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Social Media Marketing</span>
+                                    <span class="skill-pct">82%</span>
+                                </div>
+                                <div class="skill-track" role="progressbar" aria-valuenow="82" aria-valuemin="0"
+                                    aria-valuemax="100" aria-label="Social Media Marketing skill level 82%">
+                                    <div class="skill-fill" data-width="82"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Affiliate Marketing</span>
+                                    <span class="skill-pct">70%</span>
+                                </div>
+                                <div class="skill-track" role="progressbar" aria-valuenow="70" aria-valuemin="0"
+                                    aria-valuemax="100" aria-label="Affiliate Marketing skill level 70%">
+                                    <div class="skill-fill" data-width="70"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Content Strategy</span>
+                                    <span class="skill-pct">78%</span>
+                                </div>
+                                <div class="skill-track" role="progressbar" aria-valuenow="78" aria-valuemin="0"
+                                    aria-valuemax="100" aria-label="Content Strategy skill level 78%">
+                                    <div class="skill-fill" data-width="78"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-group reveal">
+                        <h3 class="skill-group-title"><i class="fas fa-microchip" aria-hidden="true"></i> AI</h3>
+                        <div class="skill-bars">
+                            <div class="skill-bar-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">AI Prompt Engineering</span>
+                                    <span class="skill-pct">88%</span>
+                                </div>
+                                <div class="skill-track" role="progressbar" aria-valuenow="88" aria-valuemin="0"
+                                    aria-valuemax="100" aria-label="AI Prompt Engineering skill level 88%">
+                                    <div class="skill-fill" data-width="88"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">AI Workflow Automation</span>
+                                    <span class="skill-pct">75%</span>
+                                </div>
+                                <div class="skill-track" role="progressbar" aria-valuenow="75" aria-valuemin="0"
+                                    aria-valuemax="100" aria-label="AI Workflow Automation skill level 75%">
+                                    <div class="skill-fill" data-width="75"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">ChatGPT / LLM Tools</span>
+                                    <span class="skill-pct">90%</span>
+                                </div>
+                                <div class="skill-track" role="progressbar" aria-valuenow="90" aria-valuemin="0"
+                                    aria-valuemax="100" aria-label="ChatGPT LLM Tools skill level 90%">
+                                    <div class="skill-fill" data-width="90"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Tech badges -->
+                <div class="tech-badges reveal" aria-label="Technology badges">
+                    <span class="badge"><i class="fab fa-html5" aria-hidden="true"></i> HTML5</span>
+                    <span class="badge"><i class="fab fa-css3-alt" aria-hidden="true"></i> CSS3</span>
+                    <span class="badge"><i class="fab fa-js" aria-hidden="true"></i> JavaScript</span>
+                    <span class="badge"><i class="fab fa-github" aria-hidden="true"></i> GitHub</span>
+                    <span class="badge"><i class="fas fa-robot" aria-hidden="true"></i> ChatGPT</span>
+                    <span class="badge"><i class="fab fa-shopify" aria-hidden="true"></i> Shopify</span>
+                    <span class="badge"><i class="fab fa-linux" aria-hidden="true"></i> Linux</span>
+                    <span class="badge"><i class="fab fa-figma" aria-hidden="true"></i> Figma</span>
+                    <span class="badge"><i class="fab fa-amazon" aria-hidden="true"></i> Amazon Affiliate</span>
+                    <span class="badge"><i class="fas fa-network-wired" aria-hidden="true"></i> Networking</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CERTIFICATIONS SECTION ===== -->
+        <section id="certifications" class="section section-alt reveal" aria-labelledby="cert-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// certifications</span>
+                    <h2 id="cert-heading" class="section-title">My Credentials</h2>
+                    <div class="section-line" aria-hidden="true"></div>
+                </div>
+                <div class="cert-grid">
+
+                    <article class="cert-card reveal" aria-labelledby="cert-1">
+                        <div class="cert-icon-wrap">
+                            <i class="fas fa-robot cert-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="cert-body">
+                            <h3 id="cert-1" class="cert-title">Prompt Engineering with ChatGPT</h3>
+                            <span class="cert-platform">Coursera / OpenAI</span>
+                            <div class="cert-verified">
+                                <i class="fas fa-circle-check" aria-hidden="true"></i>
+                                Verified Certificate
+                            </div>
+                        </div>
+                        <div class="cert-badge-glow" aria-hidden="true"></div>
+                    </article>
+
+                    <article class="cert-card reveal" aria-labelledby="cert-2">
+                        <div class="cert-icon-wrap">
+                            <i class="fab fa-shopify cert-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="cert-body">
+                            <h3 id="cert-2" class="cert-title">Shopify Tutorial</h3>
+                            <span class="cert-platform">Shopify Academy</span>
+                            <div class="cert-verified">
+                                <i class="fas fa-circle-check" aria-hidden="true"></i>
+                                Verified Certificate
+                            </div>
+                        </div>
+                        <div class="cert-badge-glow" aria-hidden="true"></div>
+                    </article>
+
+                    <article class="cert-card reveal" aria-labelledby="cert-3">
+                        <div class="cert-icon-wrap">
+                            <i class="fas fa-diagram-project cert-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="cert-body">
+                            <h3 id="cert-3" class="cert-title">Project / Product Management Frameworks</h3>
+                            <span class="cert-platform">PMI / Coursera</span>
+                            <div class="cert-verified">
+                                <i class="fas fa-circle-check" aria-hidden="true"></i>
+                                Verified Certificate
+                            </div>
+                        </div>
+                        <div class="cert-badge-glow" aria-hidden="true"></div>
+                    </article>
+
+                    <article class="cert-card reveal" aria-labelledby="cert-4">
+                        <div class="cert-icon-wrap">
+                            <i class="fab fa-github cert-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="cert-body">
+                            <h3 id="cert-4" class="cert-title">GitHub Bootcamp Course</h3>
+                            <span class="cert-platform">GitHub / Udemy</span>
+                            <div class="cert-verified">
+                                <i class="fas fa-circle-check" aria-hidden="true"></i>
+                                Verified Certificate
+                            </div>
+                        </div>
+                        <div class="cert-badge-glow" aria-hidden="true"></div>
+                    </article>
+
+                    <article class="cert-card reveal" aria-labelledby="cert-5">
+                        <div class="cert-icon-wrap">
+                            <i class="fab fa-amazon cert-icon" aria-hidden="true"></i>
+                        </div>
+                        <div class="cert-body">
+                            <h3 id="cert-5" class="cert-title">Amazon Affiliate Marketing</h3>
+                            <span class="cert-platform">Amazon Associates</span>
+                            <div class="cert-verified">
+                                <i class="fas fa-circle-check" aria-hidden="true"></i>
+                                Verified Certificate
+                            </div>
+                        </div>
+                        <div class="cert-badge-glow" aria-hidden="true"></div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== EDUCATION SECTION ===== -->
+        <section id="education" class="section reveal" aria-labelledby="edu-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// education</span>
+                    <h2 id="edu-heading" class="section-title">Academic Journey</h2>
+                    <div class="section-line" aria-hidden="true"></div>
+                </div>
+                <div class="timeline" role="list">
+                    <div class="timeline-item reveal" role="listitem">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="timeline-connector" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-year">2021 – 2023</div>
+                            <h3 class="timeline-institution">Saraswati Vidhya Mandir</h3>
+                            <p class="timeline-degree">Secondary Education</p>
+                            <p class="timeline-desc">Foundational years of academic learning that sparked a curiosity
+                                for technology, problem-solving, and digital exploration — setting the stage for a
+                                multi-disciplinary career path.</p>
+                            <div class="timeline-tags">
+                                <span class="t-tag">Computer Science</span>
+                                <span class="t-tag">Mathematics</span>
+                                <span class="t-tag">Science</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal" role="listitem">
+                        <div class="timeline-dot active" aria-hidden="true"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-year current">2023 – Present</div>
+                            <h3 class="timeline-institution">Self-Directed Learning</h3>
+                            <p class="timeline-degree">Multi-Domain Professional Development</p>
+                            <p class="timeline-desc">Continuous self-learning across AI, Digital
+                                Marketing, Web Development, and Graphic Design — completing certifications and
+                                real-world projects.</p>
+                            <div class="timeline-tags">
+                                <span class="t-tag active-tag">AI &amp; ML</span>
+                                <span class="t-tag active-tag">Digital Marketing</span>
+                                <span class="t-tag active-tag">Web Dev</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SOCIAL LINKS SECTION ===== -->
+        <section id="social" class="section section-alt reveal" aria-labelledby="social-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// connect</span>
+                    <h2 id="social-heading" class="section-title">Find Me Online</h2>
+                    <div class="section-line" aria-hidden="true"></div>
+                </div>
+                <div class="social-cards">
+                    <a href="https://www.linkedin.com/in/abhinav-kumar-xa" target="_blank" rel="noopener noreferrer"
+                        class="social-card linkedin reveal" aria-label="Visit Abhinav Kumar's LinkedIn profile">
+                        <div class="social-card-icon">
+                            <i class="fab fa-linkedin" aria-hidden="true"></i>
+                        </div>
+                        <div class="social-card-body">
+                            <h3 class="social-card-title">LinkedIn</h3>
+                            <p class="social-card-handle">@abhinav-kumar-xa</p>
+                            <span class="social-card-action">View Profile <i class="fas fa-arrow-right"
+                                    aria-hidden="true"></i></span>
+                        </div>
+                    </a>
+                    <a href="https://github.com/kumarabhinav-bit/" target="_blank" rel="noopener noreferrer"
+                        class="social-card github reveal" aria-label="Visit Abhinav Kumar's GitHub profile">
+                        <div class="social-card-icon">
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                        </div>
+                        <div class="social-card-body">
+                            <h3 class="social-card-title">GitHub</h3>
+                            <p class="social-card-handle">@kumarabhinav-bit</p>
+                            <span class="social-card-action">View Repos <i class="fas fa-arrow-right"
+                                    aria-hidden="true"></i></span>
+                        </div>
+                    </a>
+                    <a href="https://www.instagram.com/abhinav.xa" target="_blank" rel="noopener noreferrer"
+                        class="social-card instagram reveal" aria-label="Visit Abhinav Kumar's Instagram profile">
+                        <div class="social-card-icon">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                        </div>
+                        <div class="social-card-body">
+                            <h3 class="social-card-title">Instagram</h3>
+                            <p class="social-card-handle">@abhinav.xa</p>
+                            <span class="social-card-action">Follow <i class="fas fa-arrow-right"
+                                    aria-hidden="true"></i></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT / FOOTER SECTION ===== -->
+        <section id="contact" class="section reveal" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// get_in_touch</span>
+                    <h2 id="contact-heading" class="section-title">Let's Collaborate</h2>
+                    <div class="section-line" aria-hidden="true"></div>
+                </div>
+                <div class="contact-content reveal">
+                    <p class="contact-tagline">
+                        Have a project in mind? Want to discuss AI, marketing, design, or web development?<br />
+                        I'm always open to new opportunities and conversations.
+                    </p>
+                    <div class="contact-cards">
+                        <a href="mailto:businessabhinav66@gmail.com" class="contact-card email-card"
+                            aria-label="Send email to Abhinav Kumar">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <div>
+                                <span class="contact-card-label">Email</span>
+                                <span class="contact-card-value">businessabhinav66@gmail.com</span>
+                            </div>
+                        </a>
+                        <div class="contact-card location-card" aria-label="Location information">
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            <div>
+                                <span class="contact-card-label">Location</span>
+                                <span class="contact-card-value">Gonda, Uttar Pradesh, India</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/919305298053?text=Hi%20Abhinav!%20I%20saw%20your%20portfolio%20and%20would%20love%20to%20connect."
+                        target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-large" id="contact-btn">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        Send a Message
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <span class="logo-text">AK<span class="logo-accent">.</span></span>
+                <p class="footer-tagline">AI · Marketing · Design · Web</p>
+            </div>
+            <div class="footer-links" aria-label="Footer navigation">
+                <a href="#hero">Home</a>
+                <a href="#services">Services</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-social" aria-label="Social media links">
+                <a href="https://www.linkedin.com/in/abhinav-kumar-xa" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                </a>
+                <a href="https://github.com/kumarabhinav-bit/" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub">
+                    <i class="fab fa-github" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/abhinav.xa" target="_blank" rel="noopener noreferrer"
+                    aria-label="Instagram">
+                    <i class="fab fa-instagram" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Abhinav Kumar. All Rights Reserved.</p>
+            <p class="footer-credit">Crafted with <i class="fas fa-heart" aria-hidden="true"></i> &amp; Code</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
